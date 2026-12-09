@@ -171,26 +171,30 @@ def train_yolo_pose(
     val_img_dir = dataset_root / cfg["val"]
     val_preds_dir = run_dir / "val_predictions"
     val_preds_dir.mkdir(parents=True, exist_ok=True)
+    val_pred_labels_dir = run_dir / "val_pred_labels"
+    val_pred_labels_dir.mkdir(parents=True, exist_ok=True)
 
     saved_pred_paths: list[Path] = []
     if val_img_dir.exists():
-        val_images = sorted(
+        all_val_images = sorted(
             p for p in val_img_dir.glob("*")
             if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"}
-        )[:12]
-        if val_images:
+        )
+        if all_val_images:
             preds = eval_model.predict(
-                source=[str(p) for p in val_images],
+                source=[str(p) for p in all_val_images],
                 imgsz=imgsz,
                 device=resolved_device,
                 save=False,
                 verbose=False,
             )
-            for img_path, res in zip(val_images, preds):
-                plotted = res.plot()
-                out_file = val_preds_dir / img_path.name
-                cv2.imwrite(str(out_file), plotted)
-                saved_pred_paths.append(out_file)
+            for idx, (img_path, res) in enumerate(zip(all_val_images, preds)):
+                res.save_txt(str(val_pred_labels_dir / f"{img_path.stem}.txt"))
+                if idx < 12:
+                    plotted = res.plot()
+                    out_file = val_preds_dir / img_path.name
+                    cv2.imwrite(str(out_file), plotted)
+                    saved_pred_paths.append(out_file)
 
     grid_path = run_dir / "val_predictions_grid.png"
     grid_saved = save_prediction_grid(saved_pred_paths, grid_path)

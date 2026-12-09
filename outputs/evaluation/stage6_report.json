@@ -1,0 +1,16 @@
+{
+  "pose_evaluation": {
+    "pose_evaluated": false,
+    "reason": "Missing GT (outputs\\yolo_pose_dataset\\labels\\val) or prediction (outputs\\pose_training\\yolo_pose\\val_pred_labels) labels directory."
+  },
+  "ml_analysis": {
+    "features_loaded": false,
+    "reason": "Feature CSV not found (outputs\\tracking\\tracked_features.csv). Run Stage 5 or image feature extraction first.",
+    "pca": {
+      "pca_completed": false
+    },
+    "classification": {
+      "classification_completed": false
+    }
+  }
+}
