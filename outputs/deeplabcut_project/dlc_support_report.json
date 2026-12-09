@@ -1,0 +1,12 @@
+{
+  "deeplabcut_installed": false,
+  "dlc_csv_exists": false,
+  "images_exist": false,
+  "multi_instance_warning_count": 0,
+  "supported": false,
+  "reasons": [
+    "`deeplabcut` package is not installed in the current Python environment.",
+    "DeepLabCut label CSV not found at `outputs\\annotations\\deeplabcut\\CollectedData_annotator.csv`.",
+    "No images found in `data`."
+  ]
+}

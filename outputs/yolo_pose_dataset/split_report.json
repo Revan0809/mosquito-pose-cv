@@ -1,0 +1,9 @@
+{
+  "ready_for_training": false,
+  "reason": "No paired image/label samples found. Add images to data/ and run Stage 3 conversion first.",
+  "paired_count": 0,
+  "unpaired_images_count": 0,
+  "train_count": 0,
+  "val_count": 0,
+  "dataset_yaml": null
+}
