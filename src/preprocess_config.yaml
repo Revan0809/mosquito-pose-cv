@@ -1,0 +1,49 @@
+# Stage 2 Preprocessing Configuration
+# Pass to src/preprocess.py with: python src/preprocess.py --config src/preprocess_config.yaml
+
+input_dir: "data"
+output_dir: "outputs/preprocessed"
+
+# 1. Resize
+enable_resize: true
+target_width: 640
+target_height: 640
+keep_aspect_ratio: true
+pad_color: [114, 114, 114]
+
+# 2. Denoising: gaussian | median | bilateral | nlmeans
+enable_denoise: true
+denoise_method: "bilateral"
+denoise_kernel: 5
+bilateral_sigma_color: 50.0
+bilateral_sigma_space: 50.0
+nlmeans_h: 10.0
+
+# 3. Contrast enhancement (CLAHE on LAB L-channel)
+enable_clahe: true
+clahe_clip_limit: 2.0
+clahe_tile_grid: [8, 8]
+
+# 4. Colour space tests: rgb, hsv, gray
+enable_color_spaces: true
+color_spaces: ["rgb", "hsv", "gray"]
+
+# 5. Thresholding: otsu | adaptive_gaussian | adaptive_mean | binary
+enable_threshold: true
+threshold_method: "otsu"
+threshold_value: 127
+adaptive_block_size: 15
+adaptive_c: 4
+threshold_invert: false
+
+# 6. Edge detection: canny | sobel | laplacian
+enable_edges: true
+edge_method: "canny"
+canny_low: 50
+canny_high: 150
+edge_kernel: 3
+
+# Outputs
+save_intermediate: true
+save_comparisons: true
+max_comparisons: 12
