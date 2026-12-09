@@ -1,0 +1,6 @@
+{
+  "videos_found": 0,
+  "tracked_videos": 0,
+  "skipped_reason": "No video files found in data/. Stage 5 video tracking applies only when videos are present.",
+  "results": []
+}
