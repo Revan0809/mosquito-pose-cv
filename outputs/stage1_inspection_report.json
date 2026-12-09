@@ -1,0 +1,31 @@
+{
+  "data_dir": "data",
+  "total_files": 0,
+  "file_types": {},
+  "images": {
+    "total": 0,
+    "readable": 0,
+    "corrupt_count": 0,
+    "corrupt_files": [],
+    "sizes": {},
+    "channels": {}
+  },
+  "videos": {
+    "total": 0,
+    "readable": 0,
+    "corrupt_count": 0,
+    "corrupt_files": [],
+    "metadata": []
+  },
+  "labels": {
+    "detected_formats": {},
+    "annotation_class_balance": {},
+    "folder_class_balance": {},
+    "unlabeled_image_count": 0,
+    "unlabeled_images_sample": []
+  },
+  "other_files_count": 0,
+  "other_files_sample": [],
+  "samples_grid_saved": false,
+  "samples_grid_path": null
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large raw data / model weights (keep data/.gitkeep and outputs/.gitkeep)
+data/*
+!data/.gitkeep
+outputs/*.pt
+outputs/*.onnx
+runs/

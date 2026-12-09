@@ -1,0 +1,21 @@
+# Core computer vision & numerics
+numpy>=1.24.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+Pillow>=10.0.0
+scipy>=1.10.0
+
+# Data handling & visualization
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# Pose estimation & machine learning
+ultralytics>=8.1.0
+scikit-learn>=1.3.0
+# deeplabcut  # Optional: install in a dedicated env or Colab/Kaggle for DLC comparison
+
+# Notebooks
+jupyter>=1.0.0
