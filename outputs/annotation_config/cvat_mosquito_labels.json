@@ -1,0 +1,35 @@
+[
+  {
+    "name": "mosquito",
+    "color": "#ff3b30",
+    "type": "skeleton",
+    "attributes": [],
+    "sublabels": [
+      {
+        "name": "Head Center",
+        "color": "#ffcc00",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "Thorax Center",
+        "color": "#34c759",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "Abdomen Base",
+        "color": "#007aff",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "Abdomen Tip",
+        "color": "#af52de",
+        "type": "points",
+        "attributes": []
+      }
+    ],
+    "svg": "<line x1=\"15\" y1=\"50\" x2=\"40\" y2=\"50\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"2\"></line><line x1=\"40\" y1=\"50\" x2=\"65\" y2=\"50\" data-type=\"edge\" data-node-from=\"2\" data-node-to=\"3\"></line><line x1=\"65\" y1=\"50\" x2=\"90\" y2=\"50\" data-type=\"edge\" data-node-from=\"3\" data-node-to=\"4\"></line><circle r=\"1.5\" cx=\"15\" cy=\"50\" data-type=\"element node\" data-element-id=\"1\" data-node-id=\"1\" data-label-name=\"Head Center\"></circle><circle r=\"1.5\" cx=\"40\" cy=\"50\" data-type=\"element node\" data-element-id=\"2\" data-node-id=\"2\" data-label-name=\"Thorax Center\"></circle><circle r=\"1.5\" cx=\"65\" cy=\"50\" data-type=\"element node\" data-element-id=\"3\" data-node-id=\"3\" data-label-name=\"Abdomen Base\"></circle><circle r=\"1.5\" cx=\"90\" cy=\"50\" data-type=\"element node\" data-element-id=\"4\" data-node-id=\"4\" data-label-name=\"Abdomen Tip\"></circle>"
+  }
+]

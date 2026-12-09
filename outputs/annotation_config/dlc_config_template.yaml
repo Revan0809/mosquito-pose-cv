@@ -1,0 +1,45 @@
+# DeepLabCut Project Configuration Template (Stage 3)
+# Note: Adjust `project_path` and `video_sets` when initializing a real DLC project.
+
+Task: mosquito_pose
+scorer: annotator
+date: 2026-12-09
+multianimalproject: false
+identity: false
+
+# Project path (update to your local or Colab/Kaggle path)
+project_path: .
+
+# Training / evaluation fractions
+TrainingFraction:
+  - 0.8
+iteration: 0
+default_net_type: resnet_50
+default_augmenter: default
+snapshotindex: -1
+batch_size: 8
+
+# Exact 4 keypoints (do not rename or reorder)
+bodyparts:
+  - Head Center
+  - Thorax Center
+  - Abdomen Base
+  - Abdomen Tip
+
+# Anatomical skeleton edges
+skeleton:
+  - - Head Center
+    - Thorax Center
+  - - Thorax Center
+    - Abdomen Base
+  - - Abdomen Base
+    - Abdomen Tip
+
+skeleton_color: yellow
+pcutoff: 0.6
+dotsize: 6
+alphavalue: 0.7
+colormap: rainbow
+
+# Video/image sets placeholder (populated by deeplabcut.create_new_project)
+video_sets: {}
