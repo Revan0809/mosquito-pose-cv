@@ -4,13 +4,163 @@
     "reason": "Missing GT (outputs\\yolo_pose_dataset\\labels\\val) or prediction (outputs\\pose_training\\yolo_pose\\val_pred_labels) labels directory."
   },
   "ml_analysis": {
-    "features_loaded": false,
-    "reason": "Feature CSV not found (outputs\\tracking\\tracked_features.csv). Run Stage 5 or image feature extraction first.",
+    "features_loaded": true,
+    "rows": 140,
+    "feature_columns": [
+      "bgr_b_mean",
+      "bgr_b_std",
+      "bgr_g_mean",
+      "bgr_g_std",
+      "bgr_r_mean",
+      "bgr_r_std",
+      "hsv_h_mean",
+      "hsv_h_std",
+      "hsv_s_mean",
+      "hsv_s_std",
+      "hsv_v_mean",
+      "hsv_v_std",
+      "lab_l_mean",
+      "lab_l_std",
+      "lab_a_mean",
+      "lab_a_std",
+      "lab_b_mean",
+      "lab_b_std",
+      "hue_bin_0",
+      "hue_bin_1",
+      "hue_bin_2",
+      "hue_bin_3",
+      "hue_bin_4",
+      "hue_bin_5",
+      "hue_bin_6",
+      "hue_bin_7",
+      "sat_bin_0",
+      "sat_bin_1",
+      "sat_bin_2",
+      "sat_bin_3",
+      "canny_edge_density",
+      "sobel_mag_mean",
+      "sobel_mag_std",
+      "laplacian_var",
+      "fg_area_ratio",
+      "fg_aspect_ratio",
+      "fg_solidity",
+      "fg_circularity",
+      "hu_0",
+      "hu_1",
+      "hu_2"
+    ],
     "pca": {
-      "pca_completed": false
+      "pca_completed": true,
+      "explained_variance_ratio": [
+        0.2608555423431173,
+        0.1474814267692199
+      ],
+      "pca_variance_csv": "outputs\\evaluation\\pca_variance.csv",
+      "pca_plot": "outputs\\evaluation\\pca_projection.png"
     },
     "classification": {
-      "classification_completed": false
+      "classification_completed": true,
+      "results": [
+        {
+          "model": "RandomForest",
+          "train_samples": 112,
+          "test_samples": 28,
+          "accuracy": 0.6786,
+          "f1_macro": 0.6729,
+          "f1_weighted": 0.6729
+        },
+        {
+          "model": "SVM_RBF",
+          "train_samples": 112,
+          "test_samples": 28,
+          "accuracy": 0.6071,
+          "f1_macro": 0.6027,
+          "f1_weighted": 0.6027
+        }
+      ],
+      "ml_results_csv": "outputs\\evaluation\\ml_results.csv",
+      "confusion_matrices_plot": "outputs\\evaluation\\confusion_matrices.png",
+      "rf_feature_importance_plot": "outputs\\evaluation\\rf_feature_importance.png",
+      "classification_reports": {
+        "RandomForest": {
+          "Aedes_cinereus": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5714285714285714,
+            "f1-score": 0.6153846153846154,
+            "support": 7.0
+          },
+          "Culiseta_annulata": {
+            "precision": 0.42857142857142855,
+            "recall": 0.42857142857142855,
+            "f1-score": 0.42857142857142855,
+            "support": 7.0
+          },
+          "aedes_aegypti": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1-score": 0.9333333333333333,
+            "support": 7.0
+          },
+          "aedes_albopictus": {
+            "precision": 0.7142857142857143,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.7142857142857143,
+            "support": 7.0
+          },
+          "accuracy": 0.6785714285714286,
+          "macro avg": {
+            "precision": 0.6711309523809523,
+            "recall": 0.6785714285714286,
+            "f1-score": 0.672893772893773,
+            "support": 28.0
+          },
+          "weighted avg": {
+            "precision": 0.6711309523809523,
+            "recall": 0.6785714285714286,
+            "f1-score": 0.672893772893773,
+            "support": 28.0
+          }
+        },
+        "SVM_RBF": {
+          "Aedes_cinereus": {
+            "precision": 0.6,
+            "recall": 0.42857142857142855,
+            "f1-score": 0.5,
+            "support": 7.0
+          },
+          "Culiseta_annulata": {
+            "precision": 0.2857142857142857,
+            "recall": 0.2857142857142857,
+            "f1-score": 0.2857142857142857,
+            "support": 7.0
+          },
+          "aedes_aegypti": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 7.0
+          },
+          "aedes_albopictus": {
+            "precision": 0.5555555555555556,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.625,
+            "support": 7.0
+          },
+          "accuracy": 0.6071428571428571,
+          "macro avg": {
+            "precision": 0.6103174603174604,
+            "recall": 0.6071428571428571,
+            "f1-score": 0.6026785714285714,
+            "support": 28.0
+          },
+          "weighted avg": {
+            "precision": 0.6103174603174603,
+            "recall": 0.6071428571428571,
+            "f1-score": 0.6026785714285714,
+            "support": 28.0
+          }
+        }
+      }
     }
   }
 }

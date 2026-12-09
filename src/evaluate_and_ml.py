@@ -347,7 +347,7 @@ def run_classifiers(
 
         cm = confusion_matrix(y_test, y_pred, labels=labels_sorted)
         disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=labels_sorted)
-        disp.plot(ax=axes_cm[idx], colorbar=False)
+        disp.plot(ax=axes_cm[idx], colorbar=False, xticks_rotation=25)
         axes_cm[idx].set_title(f"{name} (Acc={acc:.3f}, F1={f1_macro:.3f})")
 
         if name == "RandomForest":

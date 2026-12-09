@@ -1,0 +1,1274 @@
+{
+  "source_dataset": "iloncka/mosquito-species-detection-dataset",
+  "license": "CC-BY-SA-4.0",
+  "per_species_target": 35,
+  "downloaded_counts": {
+    "Culiseta_annulata": 35,
+    "Aedes_cinereus": 35,
+    "aedes_albopictus": 35,
+    "aedes_aegypti": 35
+  },
+  "total_images": 140,
+  "records": [
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\93fdd17efa026cb6606919528365fa1fd4962381.jpg",
+      "label_file": "data\\Culiseta_annulata\\93fdd17efa026cb6606919528365fa1fd4962381.txt",
+      "width": 1023,
+      "height": 987,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\95fdce324543ec65faa74215760ac10005a8f613.jpg",
+      "label_file": "data\\Culiseta_annulata\\95fdce324543ec65faa74215760ac10005a8f613.txt",
+      "width": 1238,
+      "height": 1775,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\09b06f76e5dd967c2e4f6ddc3a95265553f9737e.jpg",
+      "label_file": "data\\Culiseta_annulata\\09b06f76e5dd967c2e4f6ddc3a95265553f9737e.txt",
+      "width": 2048,
+      "height": 1894,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\8a8a30cabc32275cc409ac8f67e83b5ed0f3543d.jpg",
+      "label_file": "data\\Culiseta_annulata\\8a8a30cabc32275cc409ac8f67e83b5ed0f3543d.txt",
+      "width": 1000,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\3def42d4ee56d72715d6504f7c829876de3119bb.jpg",
+      "label_file": "data\\Culiseta_annulata\\3def42d4ee56d72715d6504f7c829876de3119bb.txt",
+      "width": 1000,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\ba10303f6a3fc552c907c84f588f31ccc35ef877.jpg",
+      "label_file": "data\\Culiseta_annulata\\ba10303f6a3fc552c907c84f588f31ccc35ef877.txt",
+      "width": 1000,
+      "height": 667,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\fbef846272f0f5736234c96874be5c0f06d8843f.jpg",
+      "label_file": "data\\Culiseta_annulata\\fbef846272f0f5736234c96874be5c0f06d8843f.txt",
+      "width": 2048,
+      "height": 1542,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\58891b6a199e1991baf026cd5075f141a14912ae.jpg",
+      "label_file": "data\\Culiseta_annulata\\58891b6a199e1991baf026cd5075f141a14912ae.txt",
+      "width": 750,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\d001180c28f0c1ebd847fb99fa348d7b64f7b804.jpg",
+      "label_file": "data\\Culiseta_annulata\\d001180c28f0c1ebd847fb99fa348d7b64f7b804.txt",
+      "width": 1134,
+      "height": 1544,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\8d34332d173752e2c05d6659d3a11d681fa6a1e5.jpg",
+      "label_file": "data\\Culiseta_annulata\\8d34332d173752e2c05d6659d3a11d681fa6a1e5.txt",
+      "width": 1798,
+      "height": 1066,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\d3b3f786cb8cae8a1b7f8267a39bc86aceaaea7c.jpg",
+      "label_file": "data\\Culiseta_annulata\\d3b3f786cb8cae8a1b7f8267a39bc86aceaaea7c.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\7b9d8041f5a9c52fab0fcead76275ad5bf01578c.jpg",
+      "label_file": "data\\Culiseta_annulata\\7b9d8041f5a9c52fab0fcead76275ad5bf01578c.txt",
+      "width": 1348,
+      "height": 1303,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\a2bb257d614e7137fcd7c402dd2a23527e8cffee.jpg",
+      "label_file": "data\\Culiseta_annulata\\a2bb257d614e7137fcd7c402dd2a23527e8cffee.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\ed3c277253e55c5346be14013b2332a9c9d4536d.jpg",
+      "label_file": "data\\Culiseta_annulata\\ed3c277253e55c5346be14013b2332a9c9d4536d.txt",
+      "width": 750,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\0fef99d609a3b3a5fc28c4af4dd9786dfc8155b5.jpg",
+      "label_file": "data\\Culiseta_annulata\\0fef99d609a3b3a5fc28c4af4dd9786dfc8155b5.txt",
+      "width": 1600,
+      "height": 1355,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\5d64f54f468c75492c41274b763cfef1d4c2071f.jpg",
+      "label_file": "data\\Culiseta_annulata\\5d64f54f468c75492c41274b763cfef1d4c2071f.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\12c0513f723f9d2122c32b5c4382fb3986f89dfc.jpg",
+      "label_file": "data\\Culiseta_annulata\\12c0513f723f9d2122c32b5c4382fb3986f89dfc.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\8dd4603f4e95ead948b23fe96c93d753d8a2c7ce.jpg",
+      "label_file": "data\\Culiseta_annulata\\8dd4603f4e95ead948b23fe96c93d753d8a2c7ce.txt",
+      "width": 1024,
+      "height": 693,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\0acdad221ba6ee5e2e314602ff5158e02e71a054.jpg",
+      "label_file": "data\\Culiseta_annulata\\0acdad221ba6ee5e2e314602ff5158e02e71a054.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\812ec9dbe18aa3a2f155ae902642db8b248c5a1d.jpg",
+      "label_file": "data\\Culiseta_annulata\\812ec9dbe18aa3a2f155ae902642db8b248c5a1d.txt",
+      "width": 1542,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\d6c6d5d29f3fce74bff2dd8dd2b9888c3ae04647.jpg",
+      "label_file": "data\\Culiseta_annulata\\d6c6d5d29f3fce74bff2dd8dd2b9888c3ae04647.txt",
+      "width": 1631,
+      "height": 1746,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\acaf1fffcf86230f61aa2d2c74f4e75f50f7f41e.jpg",
+      "label_file": "data\\Culiseta_annulata\\acaf1fffcf86230f61aa2d2c74f4e75f50f7f41e.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\4e319155dd50f3e0a78c53c4b7087e079e79c006.jpg",
+      "label_file": "data\\Culiseta_annulata\\4e319155dd50f3e0a78c53c4b7087e079e79c006.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\4d250374de02573996f5adc3f6232f0ec34caad3.jpg",
+      "label_file": "data\\Culiseta_annulata\\4d250374de02573996f5adc3f6232f0ec34caad3.txt",
+      "width": 1451,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\d9c75062fc3f32562b47a74a76947a6ec2598d47.jpg",
+      "label_file": "data\\Culiseta_annulata\\d9c75062fc3f32562b47a74a76947a6ec2598d47.txt",
+      "width": 1365,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\68ddf7b6aa109e6c3231ae57efa9cdafd867d175.jpg",
+      "label_file": "data\\Culiseta_annulata\\68ddf7b6aa109e6c3231ae57efa9cdafd867d175.txt",
+      "width": 1000,
+      "height": 1000,
+      "bbox_count": 2
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\a6b7e759b3dbf7ee0d3478b6314f936e9d272e56.jpg",
+      "label_file": "data\\Culiseta_annulata\\a6b7e759b3dbf7ee0d3478b6314f936e9d272e56.txt",
+      "width": 1301,
+      "height": 1104,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\864131bcf23d547dfdbfb2f3b5ad8d34b2ad694b.jpg",
+      "label_file": "data\\Culiseta_annulata\\864131bcf23d547dfdbfb2f3b5ad8d34b2ad694b.txt",
+      "width": 2000,
+      "height": 1500,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\440c73dfc4e77221dd32198d0d0822ba9d208169.jpg",
+      "label_file": "data\\Culiseta_annulata\\440c73dfc4e77221dd32198d0d0822ba9d208169.txt",
+      "width": 1188,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\ff767916c6f506a9bf980b8ffe133cc6d326740f.jpg",
+      "label_file": "data\\Culiseta_annulata\\ff767916c6f506a9bf980b8ffe133cc6d326740f.txt",
+      "width": 750,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\6796674ab725b25b9fef35f19dae9128ad7c1f4d.jpg",
+      "label_file": "data\\Culiseta_annulata\\6796674ab725b25b9fef35f19dae9128ad7c1f4d.txt",
+      "width": 600,
+      "height": 800,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\1a6fffb21c5508d49414819a511d9b6a3c22b39b.jpg",
+      "label_file": "data\\Culiseta_annulata\\1a6fffb21c5508d49414819a511d9b6a3c22b39b.txt",
+      "width": 450,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\4094a7aa56807d17fee32db909e59d7b40003f58.jpg",
+      "label_file": "data\\Culiseta_annulata\\4094a7aa56807d17fee32db909e59d7b40003f58.txt",
+      "width": 1200,
+      "height": 1600,
+      "bbox_count": 2
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\931a6a410a65ec4a8e273c13d25db7f32ae2943e.jpg",
+      "label_file": "data\\Culiseta_annulata\\931a6a410a65ec4a8e273c13d25db7f32ae2943e.txt",
+      "width": 861,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Culiseta_annulata",
+      "class_id": 0,
+      "file": "data\\Culiseta_annulata\\2f7857ba4d0d84f816cd9be0565fb59f341596b4.jpg",
+      "label_file": "data\\Culiseta_annulata\\2f7857ba4d0d84f816cd9be0565fb59f341596b4.txt",
+      "width": 2048,
+      "height": 1856,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\5504bdf8c97727663ab19937fc61f911c63ce35f.jpg",
+      "label_file": "data\\Aedes_cinereus\\5504bdf8c97727663ab19937fc61f911c63ce35f.txt",
+      "width": 1887,
+      "height": 1888,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\37daf89e6c6919e70cc3f82e6c01d77eb7a7438e.jpg",
+      "label_file": "data\\Aedes_cinereus\\37daf89e6c6919e70cc3f82e6c01d77eb7a7438e.txt",
+      "width": 640,
+      "height": 480,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\1afbff6365ebfb731bf3b9c83a6ebeca3b25b88f.jpg",
+      "label_file": "data\\Aedes_cinereus\\1afbff6365ebfb731bf3b9c83a6ebeca3b25b88f.txt",
+      "width": 125,
+      "height": 91,
+      "bbox_count": 2
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\f38b5c7b31091a956b6a3645353ac988434e8077.jpg",
+      "label_file": "data\\Aedes_cinereus\\f38b5c7b31091a956b6a3645353ac988434e8077.txt",
+      "width": 2048,
+      "height": 1694,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\085c2b1fd6b6864a8684f086fe95dbac8295cf32.jpg",
+      "label_file": "data\\Aedes_cinereus\\085c2b1fd6b6864a8684f086fe95dbac8295cf32.txt",
+      "width": 2048,
+      "height": 1365,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\3cf1a4a099dcd0b968634cd622636d31dda4a7ef.jpg",
+      "label_file": "data\\Aedes_cinereus\\3cf1a4a099dcd0b968634cd622636d31dda4a7ef.txt",
+      "width": 1500,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\a5aca4126e433741c4e1918f259f71edf6ed13de.jpg",
+      "label_file": "data\\Aedes_cinereus\\a5aca4126e433741c4e1918f259f71edf6ed13de.txt",
+      "width": 962,
+      "height": 621,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\cc6087383f2f1874a4ec496b9c3ee371aff7d783.jpg",
+      "label_file": "data\\Aedes_cinereus\\cc6087383f2f1874a4ec496b9c3ee371aff7d783.txt",
+      "width": 800,
+      "height": 600,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\6d4a54f7be6bbdd3ef438c0cbeaae11c62c85499.jpg",
+      "label_file": "data\\Aedes_cinereus\\6d4a54f7be6bbdd3ef438c0cbeaae11c62c85499.txt",
+      "width": 1600,
+      "height": 1067,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\91a0acd387db08be2697c65534e20e5afa06a9f4.jpg",
+      "label_file": "data\\Aedes_cinereus\\91a0acd387db08be2697c65534e20e5afa06a9f4.txt",
+      "width": 2048,
+      "height": 1846,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\ce875ce5ac6e162b06fb422234c801b43c428682.jpg",
+      "label_file": "data\\Aedes_cinereus\\ce875ce5ac6e162b06fb422234c801b43c428682.txt",
+      "width": 1024,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\b2a8bd95c7198156539ab75724deb722e0b92575.jpg",
+      "label_file": "data\\Aedes_cinereus\\b2a8bd95c7198156539ab75724deb722e0b92575.txt",
+      "width": 2048,
+      "height": 1366,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\263ab263567e6446ffc3d6ce62cf96df5de98949.jpg",
+      "label_file": "data\\Aedes_cinereus\\263ab263567e6446ffc3d6ce62cf96df5de98949.txt",
+      "width": 800,
+      "height": 530,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\e76ee881bd03fa57fd2d947188f2422c88fe3fe0.jpg",
+      "label_file": "data\\Aedes_cinereus\\e76ee881bd03fa57fd2d947188f2422c88fe3fe0.txt",
+      "width": 2048,
+      "height": 1536,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\c389cd5e04129c685bf949f2cdf918a795f8d594.jpg",
+      "label_file": "data\\Aedes_cinereus\\c389cd5e04129c685bf949f2cdf918a795f8d594.txt",
+      "width": 1920,
+      "height": 676,
+      "bbox_count": 4
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\0447b307a37c02905011ecabd5bcca9142400cfb.jpg",
+      "label_file": "data\\Aedes_cinereus\\0447b307a37c02905011ecabd5bcca9142400cfb.txt",
+      "width": 1400,
+      "height": 947,
+      "bbox_count": 2
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\bee9b56e7b6b6d58b76b88e662599bfc40ae4841.jpg",
+      "label_file": "data\\Aedes_cinereus\\bee9b56e7b6b6d58b76b88e662599bfc40ae4841.txt",
+      "width": 714,
+      "height": 536,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\e56bd0088055525cfb4352f3f35345a9209e69bd.jpg",
+      "label_file": "data\\Aedes_cinereus\\e56bd0088055525cfb4352f3f35345a9209e69bd.txt",
+      "width": 856,
+      "height": 1117,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\16fd2a517a6431d83f87cff344f6237262cf89e1.jpg",
+      "label_file": "data\\Aedes_cinereus\\16fd2a517a6431d83f87cff344f6237262cf89e1.txt",
+      "width": 2048,
+      "height": 1536,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\2d7a4d0a8676cde36f43289b9ecc79f16c512c67.jpg",
+      "label_file": "data\\Aedes_cinereus\\2d7a4d0a8676cde36f43289b9ecc79f16c512c67.txt",
+      "width": 1000,
+      "height": 750,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\f0da9b55f2dd1ef51a0c91f44d6674d4ba6cfbc3.jpg",
+      "label_file": "data\\Aedes_cinereus\\f0da9b55f2dd1ef51a0c91f44d6674d4ba6cfbc3.txt",
+      "width": 1475,
+      "height": 1356,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\7700bd05f4f0231bbfc5ad6b68b7b2cd821c726f.jpg",
+      "label_file": "data\\Aedes_cinereus\\7700bd05f4f0231bbfc5ad6b68b7b2cd821c726f.txt",
+      "width": 750,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\e8b4fe7ca494c2f4930a869d9509631e071366c5.jpg",
+      "label_file": "data\\Aedes_cinereus\\e8b4fe7ca494c2f4930a869d9509631e071366c5.txt",
+      "width": 2048,
+      "height": 1869,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\99e2df50b22e101b3df492b98e423a1940e344c1.jpg",
+      "label_file": "data\\Aedes_cinereus\\99e2df50b22e101b3df492b98e423a1940e344c1.txt",
+      "width": 1536,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\5f2fca7b9410b5e7a4eebd5e527602475085fd4a.jpg",
+      "label_file": "data\\Aedes_cinereus\\5f2fca7b9410b5e7a4eebd5e527602475085fd4a.txt",
+      "width": 1920,
+      "height": 676,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\7e3f52a3be243d793786b50c01ad2532a5511e49.jpg",
+      "label_file": "data\\Aedes_cinereus\\7e3f52a3be243d793786b50c01ad2532a5511e49.txt",
+      "width": 2048,
+      "height": 2048,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\cfc6f52aaddf724ca8394ad0eb47acfb763cce10.jpg",
+      "label_file": "data\\Aedes_cinereus\\cfc6f52aaddf724ca8394ad0eb47acfb763cce10.txt",
+      "width": 750,
+      "height": 1000,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\6c7a50c6385ff2d0f721ea76f96ef00e5eb54c32.jpg",
+      "label_file": "data\\Aedes_cinereus\\6c7a50c6385ff2d0f721ea76f96ef00e5eb54c32.txt",
+      "width": 1951,
+      "height": 1300,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\d4d532ec0271969a8f65e12d9e3d6a21e55930c5.jpg",
+      "label_file": "data\\Aedes_cinereus\\d4d532ec0271969a8f65e12d9e3d6a21e55930c5.txt",
+      "width": 1920,
+      "height": 676,
+      "bbox_count": 2
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\68b9c943d7b11052767483bd0c1b76f243d7b644.jpg",
+      "label_file": "data\\Aedes_cinereus\\68b9c943d7b11052767483bd0c1b76f243d7b644.txt",
+      "width": 1200,
+      "height": 900,
+      "bbox_count": 2
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\53d416c5d19072f215ecbe2ad7e1ffef34916cd9.jpg",
+      "label_file": "data\\Aedes_cinereus\\53d416c5d19072f215ecbe2ad7e1ffef34916cd9.txt",
+      "width": 2048,
+      "height": 1366,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\a63afeb313472a5602d9363314894644890ff503.jpg",
+      "label_file": "data\\Aedes_cinereus\\a63afeb313472a5602d9363314894644890ff503.txt",
+      "width": 2048,
+      "height": 1365,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\bbcd94708c22421187ae6b04e491879ab2779fbf.jpg",
+      "label_file": "data\\Aedes_cinereus\\bbcd94708c22421187ae6b04e491879ab2779fbf.txt",
+      "width": 1371,
+      "height": 915,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\f149700b87f988a01e836a09301ac54c52c2bf0c.jpg",
+      "label_file": "data\\Aedes_cinereus\\f149700b87f988a01e836a09301ac54c52c2bf0c.txt",
+      "width": 2048,
+      "height": 1536,
+      "bbox_count": 1
+    },
+    {
+      "species": "Aedes_cinereus",
+      "class_id": 1,
+      "file": "data\\Aedes_cinereus\\8ebf3534eba34497e6047206456f724ed9eb6952.jpg",
+      "label_file": "data\\Aedes_cinereus\\8ebf3534eba34497e6047206456f724ed9eb6952.txt",
+      "width": 1243,
+      "height": 890,
+      "bbox_count": 1
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e4c95cc-247e-4f17-9419-e4b19f6842eb_jpeg.rf.377a84e33fc408d8ec2a45dde19e0667.jpg",
+      "label_file": "data\\aedes_albopictus\\6e4c95cc-247e-4f17-9419-e4b19f6842eb_jpeg.rf.377a84e33fc408d8ec2a45dde19e0667.txt",
+      "width": 189,
+      "height": 157,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e5794dd-141d-4289-9313-e3330e4d696e_jpeg.rf.4f5c967d18cd9a212ef6de1598955bbd.jpg",
+      "label_file": "data\\aedes_albopictus\\6e5794dd-141d-4289-9313-e3330e4d696e_jpeg.rf.4f5c967d18cd9a212ef6de1598955bbd.txt",
+      "width": 388,
+      "height": 294,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e57a452-d12b-4e73-b620-8b12c5045914_jpeg.rf.c01fe87e217674ffa797d9efb1ae7061.jpg",
+      "label_file": "data\\aedes_albopictus\\6e57a452-d12b-4e73-b620-8b12c5045914_jpeg.rf.c01fe87e217674ffa797d9efb1ae7061.txt",
+      "width": 2448,
+      "height": 3264,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e64f7ba-b4b0-4223-8076-3ba5c36381b5_jpeg.rf.95d0cc24c73c5e095c7cfe94407b591d.jpg",
+      "label_file": "data\\aedes_albopictus\\6e64f7ba-b4b0-4223-8076-3ba5c36381b5_jpeg.rf.95d0cc24c73c5e095c7cfe94407b591d.txt",
+      "width": 3120,
+      "height": 4160,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e731601-0b8d-49e7-b519-d830f2f32039_jpeg.rf.c53fe1c4212fc5768123369bc3dc2161.jpg",
+      "label_file": "data\\aedes_albopictus\\6e731601-0b8d-49e7-b519-d830f2f32039_jpeg.rf.c53fe1c4212fc5768123369bc3dc2161.txt",
+      "width": 3024,
+      "height": 4032,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e77f3dd-b4da-4419-8068-3ed509f0a6e7_jpeg.rf.de1fef9c9b1e6f3bc8a90fc02a898fbd.jpg",
+      "label_file": "data\\aedes_albopictus\\6e77f3dd-b4da-4419-8068-3ed509f0a6e7_jpeg.rf.de1fef9c9b1e6f3bc8a90fc02a898fbd.txt",
+      "width": 1440,
+      "height": 3200,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6e904762-bfe1-48f4-97ee-3c54892b9563_jpeg.rf.cb894ec2143b27ea5932710d97a4bd88.jpg",
+      "label_file": "data\\aedes_albopictus\\6e904762-bfe1-48f4-97ee-3c54892b9563_jpeg.rf.cb894ec2143b27ea5932710d97a4bd88.txt",
+      "width": 720,
+      "height": 1600,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6eaf14b9-e6f1-44a0-8489-70521448c648_jpeg.rf.05700d88fcb7d29a26b1d30d0c675b61.jpg",
+      "label_file": "data\\aedes_albopictus\\6eaf14b9-e6f1-44a0-8489-70521448c648_jpeg.rf.05700d88fcb7d29a26b1d30d0c675b61.txt",
+      "width": 3920,
+      "height": 2204,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6eafc3e8-95f6-4764-a814-32ff826660e8_jpeg.rf.8002d5d63851f03023d01044d6026f88.jpg",
+      "label_file": "data\\aedes_albopictus\\6eafc3e8-95f6-4764-a814-32ff826660e8_jpeg.rf.8002d5d63851f03023d01044d6026f88.txt",
+      "width": 3000,
+      "height": 4000,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6eb0160a-c096-4871-80d4-cb0d2e23f9af_jpeg.rf.ee804098d8fa16815bc85ce021d607b9.jpg",
+      "label_file": "data\\aedes_albopictus\\6eb0160a-c096-4871-80d4-cb0d2e23f9af_jpeg.rf.ee804098d8fa16815bc85ce021d607b9.txt",
+      "width": 3024,
+      "height": 4032,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6efeb546-5c6f-4c1f-9b6f-6588ce6ac080_jpeg.rf.f1e6300e26a530c055f2b175c835711e.jpg",
+      "label_file": "data\\aedes_albopictus\\6efeb546-5c6f-4c1f-9b6f-6588ce6ac080_jpeg.rf.f1e6300e26a530c055f2b175c835711e.txt",
+      "width": 2048,
+      "height": 1024,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f120be6-3ead-4644-bf28-51706def38ad_jpeg.rf.f8fc001b3add18b9e940e4d27bfef38d.jpg",
+      "label_file": "data\\aedes_albopictus\\6f120be6-3ead-4644-bf28-51706def38ad_jpeg.rf.f8fc001b3add18b9e940e4d27bfef38d.txt",
+      "width": 809,
+      "height": 1068,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f139bfd-f087-4f84-8a13-7218f8ee15e3_jpeg.rf.803784389c6e73eb4adb9f97ab278a23.jpg",
+      "label_file": "data\\aedes_albopictus\\6f139bfd-f087-4f84-8a13-7218f8ee15e3_jpeg.rf.803784389c6e73eb4adb9f97ab278a23.txt",
+      "width": 3456,
+      "height": 4608,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f44633c-9551-46c2-bad1-dc31bc0807fe_jpeg.rf.a1407cd83fb83e7a353d9c71914ef876.jpg",
+      "label_file": "data\\aedes_albopictus\\6f44633c-9551-46c2-bad1-dc31bc0807fe_jpeg.rf.a1407cd83fb83e7a353d9c71914ef876.txt",
+      "width": 4000,
+      "height": 3000,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f4a88b4-15bf-4bee-9ac1-010017a661b1_jpeg.rf.3219b84f391aeec5b1f9ee8ee3f8e88a.jpg",
+      "label_file": "data\\aedes_albopictus\\6f4a88b4-15bf-4bee-9ac1-010017a661b1_jpeg.rf.3219b84f391aeec5b1f9ee8ee3f8e88a.txt",
+      "width": 2976,
+      "height": 3968,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f4ab5a7-b40c-4aa9-821d-29eb68915144_jpeg.rf.b447d533543ac6716c4d0ca424cfbe78.jpg",
+      "label_file": "data\\aedes_albopictus\\6f4ab5a7-b40c-4aa9-821d-29eb68915144_jpeg.rf.b447d533543ac6716c4d0ca424cfbe78.txt",
+      "width": 1040,
+      "height": 1288,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f8582b9-ec57-4649-88a3-a77cb4ed3802_jpeg.rf.609846cfe1926d641936560ac8bac457.jpg",
+      "label_file": "data\\aedes_albopictus\\6f8582b9-ec57-4649-88a3-a77cb4ed3802_jpeg.rf.609846cfe1926d641936560ac8bac457.txt",
+      "width": 4000,
+      "height": 3000,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f8b0fce-139f-44f4-88cb-e7b2d532f182_jpeg.rf.18d7c8bb48245da418389acf5327f2dc.jpg",
+      "label_file": "data\\aedes_albopictus\\6f8b0fce-139f-44f4-88cb-e7b2d532f182_jpeg.rf.18d7c8bb48245da418389acf5327f2dc.txt",
+      "width": 768,
+      "height": 1024,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6f9ecb56-055e-4364-9085-bac7dbab89ef_jpeg.rf.81f7f9cf71f3ec483374da4e4853c87b.jpg",
+      "label_file": "data\\aedes_albopictus\\6f9ecb56-055e-4364-9085-bac7dbab89ef_jpeg.rf.81f7f9cf71f3ec483374da4e4853c87b.txt",
+      "width": 900,
+      "height": 1600,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6fa15f63-2c49-4bc4-a9b8-e33e9c932248_jpeg.rf.fdf3e8707c9b608d94f6c3beb78dae5e.jpg",
+      "label_file": "data\\aedes_albopictus\\6fa15f63-2c49-4bc4-a9b8-e33e9c932248_jpeg.rf.fdf3e8707c9b608d94f6c3beb78dae5e.txt",
+      "width": 3024,
+      "height": 4032,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6fb59fd4-8bda-44c4-83bf-f4d2afd39344_jpeg.rf.a3a94509b9daad65ee78d853571d4eac.jpg",
+      "label_file": "data\\aedes_albopictus\\6fb59fd4-8bda-44c4-83bf-f4d2afd39344_jpeg.rf.a3a94509b9daad65ee78d853571d4eac.txt",
+      "width": 1365,
+      "height": 1819,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6fd5cb21-7890-4519-9f4e-d9f556a9b219_jpeg.rf.2ce940341adfc584088fb03305bda26b.jpg",
+      "label_file": "data\\aedes_albopictus\\6fd5cb21-7890-4519-9f4e-d9f556a9b219_jpeg.rf.2ce940341adfc584088fb03305bda26b.txt",
+      "width": 3456,
+      "height": 4608,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6fe02929-9298-4173-b7da-89234f21ff29_jpeg.rf.7c33121201272a956971b6e0b477bfd4.jpg",
+      "label_file": "data\\aedes_albopictus\\6fe02929-9298-4173-b7da-89234f21ff29_jpeg.rf.7c33121201272a956971b6e0b477bfd4.txt",
+      "width": 2976,
+      "height": 3968,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\6ff89492-85bb-457c-983d-a65d8b6ccd9b_jpeg.rf.8fc08815f5025ad05808953b10039c32.jpg",
+      "label_file": "data\\aedes_albopictus\\6ff89492-85bb-457c-983d-a65d8b6ccd9b_jpeg.rf.8fc08815f5025ad05808953b10039c32.txt",
+      "width": 3000,
+      "height": 4000,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\7022b35d-51c9-4897-a25c-06c84155db2c_jpeg.rf.f6ccf2aa3b01ae7306c5606c9888b475.jpg",
+      "label_file": "data\\aedes_albopictus\\7022b35d-51c9-4897-a25c-06c84155db2c_jpeg.rf.f6ccf2aa3b01ae7306c5606c9888b475.txt",
+      "width": 4608,
+      "height": 2304,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\70427f17-4622-4fcb-b0bd-ddefb7d84181_jpeg.rf.0296b3a39cce933ed89421e78fede34c.jpg",
+      "label_file": "data\\aedes_albopictus\\70427f17-4622-4fcb-b0bd-ddefb7d84181_jpeg.rf.0296b3a39cce933ed89421e78fede34c.txt",
+      "width": 2592,
+      "height": 1458,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\70480e6e-b046-4edd-abf8-337da0f2f854_jpeg.rf.239b5a522f298705c54093e8b1e222ce.jpg",
+      "label_file": "data\\aedes_albopictus\\70480e6e-b046-4edd-abf8-337da0f2f854_jpeg.rf.239b5a522f298705c54093e8b1e222ce.txt",
+      "width": 3024,
+      "height": 4032,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\7048f88b-81b6-411f-bcbd-043df6c68103_jpeg.rf.ea676830d9e171fce3954d7f94d09f74.jpg",
+      "label_file": "data\\aedes_albopictus\\7048f88b-81b6-411f-bcbd-043df6c68103_jpeg.rf.ea676830d9e171fce3954d7f94d09f74.txt",
+      "width": 2000,
+      "height": 4000,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\706b7ce4-7da3-453e-aa5a-91f8ac00ff03_jpeg.rf.12b8d5d52a7840d23c17731887294c66.jpg",
+      "label_file": "data\\aedes_albopictus\\706b7ce4-7da3-453e-aa5a-91f8ac00ff03_jpeg.rf.12b8d5d52a7840d23c17731887294c66.txt",
+      "width": 1125,
+      "height": 2436,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\7075a776-7234-412d-98b1-ce2657dd0a9a_jpeg.rf.b36bd46cce6c2857b2df8cc9fe6412cf.jpg",
+      "label_file": "data\\aedes_albopictus\\7075a776-7234-412d-98b1-ce2657dd0a9a_jpeg.rf.b36bd46cce6c2857b2df8cc9fe6412cf.txt",
+      "width": 3024,
+      "height": 4032,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\707da750-eb9e-49ec-a5a5-bfd012801bee_jpeg.rf.0ff19d01bafd7e140588cc0085208d03.jpg",
+      "label_file": "data\\aedes_albopictus\\707da750-eb9e-49ec-a5a5-bfd012801bee_jpeg.rf.0ff19d01bafd7e140588cc0085208d03.txt",
+      "width": 1024,
+      "height": 1365,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\70a131fe-84e3-47c8-b8c4-3882c5ed2b78_jpeg.rf.4ec9e2ab19d9aab9a781fbca72177820.jpg",
+      "label_file": "data\\aedes_albopictus\\70a131fe-84e3-47c8-b8c4-3882c5ed2b78_jpeg.rf.4ec9e2ab19d9aab9a781fbca72177820.txt",
+      "width": 1907,
+      "height": 1908,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\70a3fa7d-d420-4c27-bb9e-053158e2e64c_jpeg.rf.4de704e35fc6acfc3fb3d93ba508185b.jpg",
+      "label_file": "data\\aedes_albopictus\\70a3fa7d-d420-4c27-bb9e-053158e2e64c_jpeg.rf.4de704e35fc6acfc3fb3d93ba508185b.txt",
+      "width": 768,
+      "height": 1024,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\70fe0eb8-9a3b-4754-a4bc-a275e337864f_jpeg.rf.f6369dcf1fe5150a87082931327ccafb.jpg",
+      "label_file": "data\\aedes_albopictus\\70fe0eb8-9a3b-4754-a4bc-a275e337864f_jpeg.rf.f6369dcf1fe5150a87082931327ccafb.txt",
+      "width": 1044,
+      "height": 1355,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_albopictus",
+      "class_id": 2,
+      "file": "data\\aedes_albopictus\\7108bc63-6010-4a45-ab07-1a6999ad56d0_jpeg.rf.a6de456dc2733abcfe4b77fa2597eb3b.jpg",
+      "label_file": "data\\aedes_albopictus\\7108bc63-6010-4a45-ab07-1a6999ad56d0_jpeg.rf.a6de456dc2733abcfe4b77fa2597eb3b.txt",
+      "width": 1024,
+      "height": 1365,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0118.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0118.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0119.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0119.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0120.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0120.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0121.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0121.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0122.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0122.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0123.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0123.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0124.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0124.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0125.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0125.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0126.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0126.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0127.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0127.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0128.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0128.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0129.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0129.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0130.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0130.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0131.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0131.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0132.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0132.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0133.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0133.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0134.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0134.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0135.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0135.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0136.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0136.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0137.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0137.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0138.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0138.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0139.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0139.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0140.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0140.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0141.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0141.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0142.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0142.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0143.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0143.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0144.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0144.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0145.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0145.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0146.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0146.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0147.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0147.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0148.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0148.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0149.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0149.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0150.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0150.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0151.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_f_NEWORLEANS_image0151.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    },
+    {
+      "species": "aedes_aegypti",
+      "class_id": 3,
+      "file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_m_NEWORLEANS_image0001.jpg",
+      "label_file": "data\\aedes_aegypti\\mal_dryad_aed_an6_aegypti-aedes_aegypti-aedes_aegypti_m_NEWORLEANS_image0001.txt",
+      "width": 2592,
+      "height": 1944,
+      "bbox_count": 0
+    }
+  ]
+}

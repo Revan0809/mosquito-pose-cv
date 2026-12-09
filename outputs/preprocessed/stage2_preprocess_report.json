@@ -1,11 +1,11 @@
 {
   "input_dir": "data",
   "output_dir": "outputs\\preprocessed",
-  "total_images_found": 0,
-  "processed_count": 0,
+  "total_images_found": 140,
+  "processed_count": 140,
   "failed_count": 0,
   "failed_files": [],
-  "comparisons_saved": 0,
+  "comparisons_saved": 8,
   "config": {
     "input_dir": "data",
     "output_dir": "outputs/preprocessed",
@@ -49,6 +49,6 @@
     "edge_kernel": 3,
     "save_intermediate": true,
     "save_comparisons": true,
-    "max_comparisons": 12
+    "max_comparisons": 8
   }
 }

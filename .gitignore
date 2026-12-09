@@ -12,9 +12,10 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Large raw data / model weights (keep data/.gitkeep and outputs/.gitkeep)
+# Large raw data / model weights / bulk preprocessed intermediates
 data/*
 !data/.gitkeep
+outputs/preprocessed/*/
 outputs/*.pt
 outputs/*.onnx
 runs/
